@@ -1,0 +1,4 @@
+- Real-Time ASL Recognition: Fast and accurate detection of hand gestures.
+- Deep Learning Classification: Utilizes a custom-trained CNN for reliable gesture classification.
+- Multimodal Output: Simultaneous text display and speech output.
+- User-Friendly Interface: A graphical interface built with Tkinter that displays the live camera feed and real-time translation. 
