@@ -1,5 +1,3 @@
-## 📖 Documentation Index  
-
 ### 📌 **Getting Started**  
 1. [Project Overview](https://github.com/RhythmusByte/Sign-Language-to-Speech/wiki/Project-Overview)  
 2. [Features & Objectives](https://github.com/RhythmusByte/Sign-Language-to-Speech/wiki/Features-&-Objectives)  
