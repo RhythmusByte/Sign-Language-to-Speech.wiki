@@ -1,4 +1,4 @@
-Key Features
+### Key Features
 
 - **Real-Time Gesture Recognition:**  
   Leverages OpenCV and cvzone for hand detection and tracking with minimal latency.
