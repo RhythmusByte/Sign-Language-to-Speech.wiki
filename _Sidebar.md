@@ -10,3 +10,5 @@
 8. [Future Enhancements](https://github.com/RhythmusByte/Sign-Language-to-Speech/wiki/Future-Enhancement)
 9. [Contributing](https://github.com/RhythmusByte/Sign-Language-to-Speech/wiki/Contributions)
 10. [License and References](https://github.com/RhythmusByte/Sign-Language-to-Speech/wiki/License-and-References)
+
+> [Detailed Documentation](https://github.com/user-attachments/files/19243617/Sign-Language-To-Speech-Conversion.pdf)
