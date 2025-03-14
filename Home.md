@@ -1,0 +1,1 @@
+Welcome to the official documentation for the **Sign Language to Speech Conversion** project. This Wiki provides an overview of the project, detailed instructions for installation and usage, and guidelines for contributions.
